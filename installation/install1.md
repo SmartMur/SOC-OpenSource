@@ -12,7 +12,7 @@ We will install and configure all of the components First and will move to Integ
  sudo apt install docker-compose
  sudo apt install docker.io
  cd /
- wget https://raw.githubusercontent.com/archanchoudhury/SOC-OpenSource/main/codes/elk/docker-compose.yml?token=AMFWN76WO6EJP3LVF5DVHNLBWN7KQ
+ wget https://raw.githubusercontent.com/archanchoudhury/SOC-OpenSource/main/codes/elk/docker-compose.yml?token=<LOCAL_SECRET>
  sudo docker-compose up -d
  ```
   - Run below to check if the host is listening on 9200, 5601 to confirm the service
